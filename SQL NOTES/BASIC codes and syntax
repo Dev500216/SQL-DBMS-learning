@@ -1,0 +1,16 @@
+Context :
+This contains all the SQL basic codes and Syntaxes
+
+1. SELECT __ FROM __
+    - this is the code used to pull request from the database . Here we say select then -- name the columns , * if we         wanna call the entire table. And then use the FROM statement to mention the TABLE.
+
+2. SELECT __ FROM __ WHERE ( CONDITION )
+    - here the condition can we expression that results in boolean outputs 
+    -- like :
+      -- WHERE a < b ;
+      -- WHERE a = b ;
+      -- WHERE p in ['--q--','--q2--',...] ;
+      -- WHERE p is '--q3--' ;
+
+3. SELECT -- expression --
+    -- We can have expression like sum, avg, max, min, / -- as expressions in the select statement as well.
